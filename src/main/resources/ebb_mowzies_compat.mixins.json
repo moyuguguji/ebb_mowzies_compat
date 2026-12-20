@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ebbmowziescompat.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "com.ebbmowziescompat.mixin.EbbMowziesCompatMixinPlugin",
+  "client": [
+    "MowziesBossBarMixin",
+    "EnhancedBossBarsEventsMixin",
+    "EnhancedBossBarsGraphicsMixin",
+    "JadeClientProxyMixin",
+    "JadeBoxElementMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
