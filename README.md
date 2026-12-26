@@ -6,7 +6,7 @@
 
 ## 中文简介
 
-适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的兼容性修复模组，用于修复 **Enhanced Boss Bars** 与 **Mowzie's Mobs** 之间的 Boss 血条冲突，并兼容 **Jade**。
+适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的兼容性修复模组，用于修复 **[Enhanced Boss Bars](https://modrinth.com/mod/enhanced-boss-bars)**（[CurseForge](https://www.curseforge.com/minecraft/mc-mods/enhanced-boss-bars)）与 **[Mowzie's Mobs](https://modrinth.com/mod/mowzies-mobs)**（[CurseForge](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs)）之间的 Boss 血条冲突，并兼容 **Jade**。
 
 ### 主要功能
 - **修复重复 Boss 血条**：消除 Enhanced Boss Bars 与 Mowzie's Mobs 同时渲染导致的重复血条问题。
@@ -33,7 +33,7 @@ MIT License
 
 ## English
 
-A compatibility mod for **Minecraft 1.21.1 (NeoForge 21.1.267)** that fixes duplicate boss bars between **Enhanced Boss Bars** and **Mowzie's Mobs**, and adds **Jade** boss bar overlap compatibility.
+A compatibility mod for **Minecraft 1.21.1 (NeoForge 21.1.267)** that fixes duplicate boss bars between **[Enhanced Boss Bars](https://modrinth.com/mod/enhanced-boss-bars)** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/enhanced-boss-bars)) and **[Mowzie's Mobs](https://modrinth.com/mod/mowzies-mobs)** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs)), and adds **Jade** boss bar overlap compatibility.
 
 ### Key Features
 - **Fix Duplicate Boss Bars**: Removes duplicate boss bar rendering between Enhanced Boss Bars and Mowzie's Mobs.
